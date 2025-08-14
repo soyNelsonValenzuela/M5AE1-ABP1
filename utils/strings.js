@@ -1,0 +1,1 @@
+export const normalizarCadena = (v) => String(v ?? '').trim().replace(/\s+/g, ' ');

@@ -1,0 +1,21 @@
+{
+  "name": "m5ae1-abp1",
+  "version": "1.0.0",
+  "description": "Simulacion de gestor de pacientes y consultorio con POO y ES6",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "node",
+    "js",
+    "ES6",
+    "POO"
+  ],
+  "author": "Nelson Valenzuela",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
